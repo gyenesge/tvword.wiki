@@ -49,11 +49,13 @@ A képernyő tetején érhetőek el a legfontosabb funkciók:
 * Kampányok listája: itt a kampányok áttekintése érhető el, azok bizonyos adatainak táblázatos megjelenítésével. Az adatok egyszerű szűrűvel szűrhetőek: az eszközökre lebontva is listázhatóak a kampányok. A kampányok mellett elérhető a "Részletek" link, illetve a "Módosítás" link, amivel a kapcsolódó funkciók elérhetőek. A képernyő alján két link segítségével hozhatunk létre új kampányt típustól függően.
 * Kampányok részletei: itt áttekinthetjük a kampány minden adatát, beleértve egy kis előnézeti képernyőt, ahol kb. megtekinthetjük, hogy az adott tartalom hogy fog mutatni egy képernyőn. A tényleges megjelenítés a megjelenítő eszköz képességeitől függően eltérthet. A képernyő lévő "Módosítás" linkkel a kampány alapadatai megváltoztathatók. A kampányok listájára a menü gombbal mehetünk vissza.
 * Kampányok létrehozása: a kampány létrehozásához meg kell adni a
-** Megnevezést: belső azonosítója a kampánynak. Működést nem befolyásolja.
-** Kezdő dátum és lejárat: két naptári napot kell megadni formátumnak megfelelően pontosan: év-hó-nap formában. Pl. 2020-01-20. Értelemszerűen a kezdő dátumnak korábbinak kell lennie a lejárati dátumnál, és mindkettőnek jövőbeli dátumnak kell lennie.
-** Megjelenítő eszköz: ki kell választani, hogy mely eszközökön fusson a kampány. Minimum egy eszközt kell kiválasztani, de akár többet is lehet. 
-** Típus függően más-más adatot kell megjeleníteni:
-*** Szöveges kampánynak meg kell adni a megjelenítendő szöveget, a háttér és a betű színét. A színeket weboldalakon használatos RGB formátumban (piros-zöld-kék hexadecimális színkódokkal) kell megadni. Ilyen kódokat pl. itt lehet beszerezni: [HTML Color Codes](https://htmlcolorcodes.com/), de minden rajzoló program is ismeri ezeket. 
+ Megnevezést: belső azonosítója a kampánynak. Működést nem befolyásolja.
++ Kezdő dátum és lejárat: két naptári napot kell megadni formátumnak megfelelően pontosan: év-hó-nap formában. Pl. 2020-01-20. Értelemszerűen a kezdő dátumnak korábbinak kell lennie a lejárati dátumnál, és mindkettőnek jövőbeli dátumnak kell lennie.
++ Megjelenítő eszköz: ki kell választani, hogy mely eszközökön fusson a kampány. Minimum egy eszközt kell kiválasztani, de akár többet is lehet. 
++ Típus függően más-más adatot kell megjeleníteni:
+    **Szöveges kampánynak** meg kell adni a megjelenítendő szöveget, a háttér és a betű színét. A színeket weboldalakon használatos RGB formátumban (piros-zöld-kék hexadecimális színkódokkal) kell megadni. Ilyen kódokat pl. itt lehet beszerezni: [HTML Color Codes](https://htmlcolorcodes.com/), de minden rajzoló program is ismeri ezeket. A képernyőn kis előnézet is elérhető.
+    **Képes kampányok** esetén egy képet kell feltölteni, ami lehet PNG, vagy JPG. Méretben maximum 5 Mb lehet. 
++ az adatok a szokásos módon "Létrehoz" gombbal lehet elmenteni, és "Mégsem" gombbal elvetni a változásokat. Mindkét esetben az áttekintő képernyő kerül megjelenítésre.
  
 
  
