@@ -27,25 +27,33 @@ Belépés után, a beállító képernyő jelenik meg, ahol a következő opció
 ### Tartalmak megjelenítése
 Az eszköz elindításával a rendszer elkezdi megjeleníteni a rá kiosztott aktív kampányokat. A kampányok lehetnek vegyesen képes és szöveges kampányok, amik egymást követve ismétlődő rendben 30 másodpercenként váltják egymást. A megjelenítésbe a "C" gomb megnyomásával lehet beavatkozni, amikor is megjelenítés megszakad, és az Eszköz beállítás képernyő jelenik meg, ahonnan akár ki is lehet lépni. 
 
-#Adminisztráció
-##Belépés
+# Adminisztráció
+## Belépés
 Adminisztrátori belépés megegyezik az eszköz belépéssel, csak más felhasználói név-jelszó szükséges hozzá.
 
-##Kilépés
+## Kilépés
 Minden képernyő alján elérhető a Kilépés gomb. Kilépés nélkül is be lehet zárni az ablakot. Célszerű ezt használni, ha az ember nem akarja beírni a jelszavát minden alkalommal.
 
-##Menü
+## Menü
 A képernyő tetején érhetőek el a legfontosabb funkciók:
 * Eszközök kezelése
 * Kampányok kezelése
 * Jelszó módosítás
 
-##Eszközök kezelése
+## Eszközök kezelése
 * Eszközök listája: itt lehet megtekinteni a meglévő eszközöket. Törölt eszközök alapból nem jelennek meg, de a "törölt eszközök megjelenítése" opcióval ezeket megjeleníthetjük. Az eszközök főbb adatai mellett Módosítás link található, ami az Eszköz módosítás funkcióba visz. Képernyő alján látható "Létrehozás" linkkel lehet új eszközt beregisztrálni.
 * Eszköz létrehozás: eszköz létrehozás során meg kell adni az eszköz nevét, rövid megjegyzést  / leírást, és az eszközhöz tartozó jelszót kétszer. A neve lesz a belépés képernyőn a felhasználói név. A rövid leírás nem jelenik meg sehol. Ez az adminisztrátornak segíthet, hogy mit kell tudni az eszközről. Létrehoz gombbal menthetőek az adatok. Mégsem linkkel az adatok elvesznek. Mindkét esetben az eszköz lista képernyőre jutunk vissza.
 * Eszközök módosítása: módosítani az eszköz leírását, jelszavát és státuszát lehet. A jelszó módosítás opcionális: ha mező üresen marad, akkor változatlan lesz a jelszó. A státusz átállításával törölhetjük az eszközt, ami nem jár valós törléssel, de ezután ezzel a képernyővel már nem lehet belépni többet. Az adatok a Mentés gombbal kerülnek mentésre, a Mégsem linkkel a változtatások elvetésre kerülnek.
 
-#Kampányok kezelése
-*Kampányok listája
+# Kampányok kezelése
+* Kampányok listája: itt a kampányok áttekintése érhető el, azok bizonyos adatainak táblázatos megjelenítésével. Az adatok egyszerű szűrűvel szűrhetőek: az eszközökre lebontva is listázhatóak a kampányok. A kampányok mellett elérhető a "Részletek" link, illetve a "Módosítás" link, amivel a kapcsolódó funkciók elérhetőek. A képernyő alján két link segítségével hozhatunk létre új kampányt típustól függően.
+* Kampányok részletei: itt áttekinthetjük a kampány minden adatát, beleértve egy kis előnézeti képernyőt, ahol kb. megtekinthetjük, hogy az adott tartalom hogy fog mutatni egy képernyőn. A tényleges megjelenítés a megjelenítő eszköz képességeitől függően eltérthet. A képernyő lévő "Módosítás" linkkel a kampány alapadatai megváltoztathatók. A kampányok listájára a menü gombbal mehetünk vissza.
+* Kampányok létrehozása: a kampány létrehozásához meg kell adni a
+** Megnevezést: belső azonosítója a kampánynak. Működést nem befolyásolja.
+** Kezdő dátum és lejárat: két naptári napot kell megadni formátumnak megfelelően pontosan: év-hó-nap formában. Pl. 2020-01-20. Értelemszerűen a kezdő dátumnak korábbinak kell lennie a lejárati dátumnál, és mindkettőnek jövőbeli dátumnak kell lennie.
+** Megjelenítő eszköz: ki kell választani, hogy mely eszközökön fusson a kampány. Minimum egy eszközt kell kiválasztani, de akár többet is lehet. 
+** Típus függően más-más adatot kell megjeleníteni:
+*** Szöveges kampánynak meg kell adni a megjelenítendő szöveget, a háttér és a betű színét. A színeket weboldalakon használatos RGB formátumban (piros-zöld-kék hexadecimális színkódokkal) kell megadni. Ilyen kódokat pl. itt lehet beszerezni: [HTML Color Codes](https://htmlcolorcodes.com/), de minden rajzoló program is ismeri ezeket. 
+ 
 
  
